@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif TC", Georgia, "Times New Roman", serif;
+  --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: #FAF9F7;
+  --color-surface: #FFFFFF;
+  --color-parchment: #F4F1EC;
+  --color-rule: #E4DFD8;
+  --color-rule-strong: #C9C0B4;
+  --color-ink: #1C1714;
+  --color-ink-secondary: #4A423B;
+  --color-ink-muted: #70665C;
+  --color-espresso: #332015;
+  --color-espresso-hover: #24160E;
+  --color-bronze: #7D4E24;
+  --color-bronze-soft: #EFE8DE;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-espresso);
+    color: #FFFFFF;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 2px;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
