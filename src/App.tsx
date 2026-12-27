@@ -290,7 +290,7 @@ export default function App() {
               </div>
 
               {/* Verbatim PDF Data Snapshot Strip */}
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-px bg-white/15 border border-white/15 mt-10">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-px bg-white/15 border border-white/15 mt-10">
                 {HERO_SNAPSHOTS.map((stat) => (
                   <div key={stat.label} className="bg-[#2B1C14] p-4 md:p-5">
                     <div className="text-[11px] text-[#CFC5BA] leading-snug mb-2">
