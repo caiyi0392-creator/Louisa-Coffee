@@ -84,7 +84,7 @@ export function Chapter2Interactive() {
       </div>
 
       <p className="text-[15px] leading-[1.85] text-[#4A423B] max-w-4xl mb-6">
-        本章以波特五力分析架構，探討台灣連鎖咖啡及相關餐飲產業的競爭程度，分析現有競爭者、潛在進入者、替代品、供應商及消費者對產業獲利的影響。
+        本章以波特五力分析架構，探討台灣連鎖咖啡及相關餐飲產業的競爭程度，分析現有競爭者、潛在進入者、替代品、供應商及消費者對產業威脅程度。
       </p>
 
       {/* Dedicated Five Forces Quick-Jump Bar + Summary Button (exclusively inside this page) */}
