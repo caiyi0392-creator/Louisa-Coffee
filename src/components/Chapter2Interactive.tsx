@@ -306,8 +306,8 @@ function FiveForcesSummaryView({
           <table className="w-full text-sm border-collapse min-w-[540px]">
             <thead>
               <tr className="bg-[#332015] text-white">
-                <th className="py-3 px-4 text-left font-medium w-[150px]">{TABLE_2_2.headers[0]}</th>
-                <th className="py-3 px-4 text-left font-medium w-[130px]">{TABLE_2_2.headers[1]}</th>
+                <th className="py-3 px-4 text-left font-medium w-[200px]">{TABLE_2_2.headers[0]}</th>
+                <th className="py-3 px-4 text-left font-medium w-[120px]">{TABLE_2_2.headers[1]}</th>
                 <th className="py-3 px-4 text-left font-medium">{TABLE_2_2.headers[2]}</th>
               </tr>
             </thead>

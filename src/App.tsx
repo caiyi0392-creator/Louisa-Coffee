@@ -78,7 +78,7 @@ const PAGES: PageDef[] = [
     code: '05',
     navLabel: '目前的策略問題分析與改善措施',
     fullTitle: '目前的策略問題分析與改善措施',
-    subtitle: '檢討兩大關鍵錯誤、管理層五項改善措施及其與 TOWS 策略對應說明（表5-1）',
+    subtitle: '檢討兩大關鍵錯誤、管理層五項改善措施及其與 TOWS 策略對應說明（表5-1 至 表5-2）',
   },
   {
     key: 'references',
